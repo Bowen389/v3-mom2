@@ -8,8 +8,11 @@
       "name": "九阳股份",
       "ret20": 0.9875696528075439,
       "ret60": 4.500593119810201,
-      "score": 13.518353288396273,
-      "status": "pending_entry"
+      "score": 13.517472950055106,
+      "buy_date": "2026-12-01",
+      "buy_open": 41.73,
+      "shares": 100,
+      "status": "pending_exit"
     },
     {
       "rank": 2,
@@ -17,8 +20,11 @@
       "name": "卡莱特",
       "ret20": 1.452034452034452,
       "ret60": 0.7920555676144998,
-      "score": 7.886476930181523,
-      "status": "pending_entry"
+      "score": 7.885225676835516,
+      "buy_date": "2026-12-01",
+      "buy_open": 76.0,
+      "shares": 0,
+      "status": "below_one_lot"
     },
     {
       "rank": 3,
@@ -26,8 +32,11 @@
       "name": "凡拓数创",
       "ret20": 0.5380060809729557,
       "ret60": 1.9526881720430111,
-      "score": 6.16801323548613,
-      "status": "pending_entry"
+      "score": 6.167560154150431,
+      "buy_date": "2026-12-01",
+      "buy_open": 89.14,
+      "shares": 0,
+      "status": "below_one_lot"
     }
   ],
   "status": "complete",
