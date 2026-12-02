@@ -1,16 +1,56 @@
 {
   "date": "2026-11-23",
   "strategy": "V3_mom2",
-  "signals": [],
-  "status": "incomplete",
-  "missing": [
-    "002642",
-    "002086",
-    "002724",
-    "600980",
-    "603706",
-    "002565",
-    "603051",
-    "002527"
-  ]
+  "signals": [
+    {
+      "rank": 1,
+      "code": "002086",
+      "name": "东方海洋",
+      "ret20": 0.7956521739130435,
+      "ret60": 1.065,
+      "score": 6.482822806068787,
+      "buy_date": "2026-11-24",
+      "buy_open": 4.41,
+      "shares": 1700,
+      "status": "closed",
+      "sell_date": "2026-11-25",
+      "sell_open": 4.54,
+      "net_pnl": 164.47,
+      "net_return": 0.021938
+    },
+    {
+      "rank": 2,
+      "code": "002148",
+      "name": "北纬科技",
+      "ret20": 0.8029315960912053,
+      "ret60": 0.7854838709677419,
+      "score": 5.611489526712825,
+      "buy_date": "2026-11-24",
+      "buy_open": 11.4,
+      "shares": 600,
+      "status": "closed",
+      "sell_date": "2026-11-25",
+      "sell_open": 10.27,
+      "net_pnl": -728.49,
+      "net_return": -0.106505
+    },
+    {
+      "rank": 3,
+      "code": "002148",
+      "name": "北纬科技",
+      "ret20": 0.8029315960912053,
+      "ret60": 0.7854838709677419,
+      "score": 5.611489526712825,
+      "buy_date": "2026-11-24",
+      "buy_open": 11.4,
+      "shares": 600,
+      "status": "closed",
+      "sell_date": "2026-11-25",
+      "sell_open": 10.27,
+      "net_pnl": -728.49,
+      "net_return": -0.106505
+    }
+  ],
+  "status": "complete",
+  "missing": []
 }
