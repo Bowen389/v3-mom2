@@ -3,8 +3,8 @@
   "end": "2026-12-02",
   "sessions": 8,
   "signals": 24,
-  "closed": 14,
-  "wins": 5,
-  "net_pnl": -2941.87,
-  "mean_net_return": -0.024296
+  "closed": 15,
+  "wins": 7,
+  "net_pnl": -685.11,
+  "mean_net_return": -0.002982
 }
