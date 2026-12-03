@@ -1,10 +1,10 @@
 {
-  "start": "2026-11-22",
-  "end": "2026-12-02",
-  "sessions": 8,
+  "start": "2026-11-23",
+  "end": "2026-12-03",
+  "sessions": 9,
   "signals": 24,
   "closed": 15,
-  "wins": 7,
-  "net_pnl": -685.11,
-  "mean_net_return": -0.002982
+  "wins": 6,
+  "net_pnl": -1969.67,
+  "mean_net_return": -0.012132
 }
