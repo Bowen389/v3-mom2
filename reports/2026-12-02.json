@@ -8,11 +8,15 @@
       "name": "华胜天成",
       "ret20": 1.2530120481927711,
       "ret60": 0.7201051248357424,
-      "score": 7.829236393766665,
+      "score": 7.829254292157489,
       "buy_date": "2026-12-03",
       "buy_open": 25.0,
       "shares": 300,
-      "status": "pending_exit"
+      "status": "closed",
+      "sell_date": "2026-12-04",
+      "sell_open": 25.52,
+      "net_pnl": 99.57,
+      "net_return": 0.013276
     },
     {
       "rank": 2,
@@ -20,11 +24,15 @@
       "name": "东方海洋",
       "ret20": 0.42682926829268286,
       "ret60": 1.1176470588235294,
-      "score": 5.630521152308193,
+      "score": 5.630505691469484,
       "buy_date": "2026-12-03",
       "buy_open": 5.07,
       "shares": 1400,
-      "status": "pending_exit"
+      "status": "closed",
+      "sell_date": "2026-12-04",
+      "sell_open": 4.55,
+      "net_pnl": -780.09,
+      "net_return": -0.109903
     },
     {
       "rank": 3,
@@ -32,11 +40,15 @@
       "name": "证通电子",
       "ret20": 0.8713768115942031,
       "ret60": 0.46110325318246104,
-      "score": 4.975054371725948,
+      "score": 4.9750572362689915,
       "buy_date": "2026-12-03",
       "buy_open": 9.91,
       "shares": 700,
-      "status": "pending_exit"
+      "status": "closed",
+      "sell_date": "2026-12-04",
+      "sell_open": 10.0,
+      "net_pnl": 10.58,
+      "net_return": 0.001525
     }
   ],
   "status": "complete",
