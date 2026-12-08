@@ -8,8 +8,11 @@
       "name": "深圳华强",
       "ret20": 0.5217842323651452,
       "ret60": 0.25010651896037506,
-      "score": 3.998925946431914,
-      "status": "pending_entry"
+      "score": 4.043246729587481,
+      "buy_date": "2026-12-08",
+      "buy_open": 28.0,
+      "shares": 200,
+      "status": "pending_exit"
     },
     {
       "rank": 2,
@@ -17,8 +20,11 @@
       "name": "电科网安",
       "ret20": 0.3546977421704298,
       "ret60": 0.3080168776371308,
-      "score": 3.331885604930673,
-      "status": "pending_entry"
+      "score": 3.4024171880472496,
+      "buy_date": "2026-12-08",
+      "buy_open": 18.65,
+      "shares": 400,
+      "status": "pending_exit"
     },
     {
       "rank": 3,
@@ -26,8 +32,11 @@
       "name": "华映科技",
       "ret20": 0.4327868852459018,
       "ret60": 0.2138888888888888,
-      "score": 3.2407293700505213,
-      "status": "pending_entry"
+      "score": 3.300615892668205,
+      "buy_date": "2026-12-08",
+      "buy_open": 4.19,
+      "shares": 1700,
+      "status": "pending_exit"
     }
   ],
   "status": "complete",
