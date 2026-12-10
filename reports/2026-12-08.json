@@ -8,11 +8,15 @@
       "name": "东方海洋",
       "ret20": 0.2640692640692641,
       "ret60": 1.5955555555555554,
-      "score": 6.8872212879465415,
+      "score": 6.9522615280584485,
       "buy_date": "2026-12-09",
       "buy_open": 6.28,
       "shares": 1100,
-      "status": "pending_exit"
+      "status": "closed",
+      "sell_date": "2026-12-10",
+      "sell_open": 6.17,
+      "net_pnl": -172.89,
+      "net_return": -0.025028
     },
     {
       "rank": 2,
@@ -20,11 +24,15 @@
       "name": "宁波东力",
       "ret20": 0.25903614457831314,
       "ret60": 1.3030303030303028,
-      "score": 5.88767935198169,
+      "score": 5.95239632637828,
       "buy_date": "2026-12-09",
       "buy_open": 25.08,
       "shares": 200,
-      "status": "pending_exit"
+      "status": "closed",
+      "sell_date": "2026-12-10",
+      "sell_open": 28.57,
+      "net_pnl": 657.1,
+      "net_return": 0.131001
     },
     {
       "rank": 3,
@@ -32,11 +40,15 @@
       "name": "电科网安",
       "ret20": 0.4858387799564272,
       "ret60": 0.4583036350677121,
-      "score": 4.4750378428085815,
+      "score": 4.554696047682771,
       "buy_date": "2026-12-09",
       "buy_open": 21.44,
       "shares": 300,
-      "status": "pending_exit"
+      "status": "closed",
+      "sell_date": "2026-12-10",
+      "sell_open": 22.48,
+      "net_pnl": 262.57,
+      "net_return": 0.040822
     }
   ],
   "status": "complete",

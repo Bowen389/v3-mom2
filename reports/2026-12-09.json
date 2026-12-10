@@ -9,7 +9,10 @@
       "ret20": 0.2592423550890004,
       "ret60": 1.5405156537753224,
       "score": 5.484095406046021,
-      "status": "pending_entry"
+      "buy_date": "2026-12-10",
+      "buy_open": 28.57,
+      "shares": 200,
+      "status": "pending_exit"
     },
     {
       "rank": 2,
@@ -18,7 +21,10 @@
       "ret20": 0.6335268505079827,
       "ret60": 0.5919377652050919,
       "score": 4.402362170777495,
-      "status": "pending_entry"
+      "buy_date": "2026-12-10",
+      "buy_open": 22.48,
+      "shares": 300,
+      "status": "pending_exit"
     },
     {
       "rank": 3,
@@ -27,7 +33,10 @@
       "ret20": 0.6699999999999999,
       "ret60": 0.35222672064777316,
       "score": 3.8337659891386466,
-      "status": "pending_entry"
+      "buy_date": "2026-12-10",
+      "buy_open": 6.32,
+      "shares": 1100,
+      "status": "pending_exit"
     }
   ],
   "status": "complete",
