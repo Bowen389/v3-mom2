@@ -8,8 +8,11 @@
       "name": "荣联科技",
       "ret20": 1.0572687224669606,
       "ret60": 0.956703910614525,
-      "score": 7.140965238245901,
-      "status": "pending_entry"
+      "score": 7.819055499212351,
+      "buy_date": "2026-12-11",
+      "buy_open": 14.14,
+      "shares": 500,
+      "status": "pending_exit"
     },
     {
       "rank": 2,
@@ -17,17 +20,23 @@
       "name": "华东重机",
       "ret20": 0.85515873015873,
       "ret60": 0.7411545623836127,
-      "score": 5.559050333692583,
-      "status": "pending_entry"
+      "score": 6.059438287582106,
+      "buy_date": "2026-12-11",
+      "buy_open": 10.08,
+      "shares": 700,
+      "status": "pending_exit"
     },
     {
       "rank": 3,
-      "code": "000530",
-      "name": "冰山冷热",
-      "ret20": 0.07031963470319647,
-      "ret60": 1.1947565543071161,
-      "score": 3.725958028981466,
-      "status": "pending_entry"
+      "code": "002685",
+      "name": "华东重机",
+      "ret20": 0.85515873015873,
+      "ret60": 0.7411545623836127,
+      "score": 6.059438287582106,
+      "buy_date": "2026-12-11",
+      "buy_open": 10.08,
+      "shares": 700,
+      "status": "pending_exit"
     }
   ],
   "status": "complete",

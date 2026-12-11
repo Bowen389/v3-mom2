@@ -12,7 +12,11 @@
       "buy_date": "2026-12-10",
       "buy_open": 28.57,
       "shares": 200,
-      "status": "pending_exit"
+      "status": "closed",
+      "sell_date": "2026-12-11",
+      "sell_open": 26.4,
+      "net_pnl": -477.96,
+      "net_return": -0.083647
     },
     {
       "rank": 2,
@@ -24,7 +28,11 @@
       "buy_date": "2026-12-10",
       "buy_open": 22.48,
       "shares": 300,
-      "status": "pending_exit"
+      "status": "closed",
+      "sell_date": "2026-12-11",
+      "sell_open": 24.5,
+      "net_pnl": 553.91,
+      "net_return": 0.082134
     },
     {
       "rank": 3,
@@ -36,7 +44,11 @@
       "buy_date": "2026-12-10",
       "buy_open": 6.32,
       "shares": 1100,
-      "status": "pending_exit"
+      "status": "closed",
+      "sell_date": "2026-12-11",
+      "sell_open": 6.65,
+      "net_pnl": 309.93,
+      "net_return": 0.044581
     }
   ],
   "status": "complete",
