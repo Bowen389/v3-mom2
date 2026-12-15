@@ -1,56 +1,13 @@
 {
   "date": "2026-12-10",
   "strategy": "V3_mom2",
-  "signals": [
-    {
-      "rank": 1,
-      "code": "002642",
-      "name": "荣联科技",
-      "ret20": 1.0572687224669606,
-      "ret60": 0.956703910614525,
-      "score": 6.3856982085971765,
-      "buy_date": "2026-12-11",
-      "buy_open": 14.14,
-      "shares": 500,
-      "status": "closed",
-      "sell_date": "2026-12-14",
-      "sell_open": 15.1,
-      "net_pnl": 425.91,
-      "net_return": 0.060242
-    },
-    {
-      "rank": 2,
-      "code": "002642",
-      "name": "荣联科技",
-      "ret20": 1.0572687224669606,
-      "ret60": 0.956703910614525,
-      "score": 6.3856982085971765,
-      "buy_date": "2026-12-11",
-      "buy_open": 14.14,
-      "shares": 500,
-      "status": "closed",
-      "sell_date": "2026-12-14",
-      "sell_open": 15.1,
-      "net_pnl": 425.91,
-      "net_return": 0.060242
-    },
-    {
-      "rank": 3,
-      "code": "002685",
-      "name": "华东重机",
-      "ret20": 0.85515873015873,
-      "ret60": 0.7411545623836127,
-      "score": 4.93785948652357,
-      "buy_date": "2026-12-11",
-      "buy_open": 10.08,
-      "shares": 700,
-      "status": "closed",
-      "sell_date": "2026-12-14",
-      "sell_open": 10.53,
-      "net_pnl": 261.31,
-      "net_return": 0.037033
-    }
-  ],
-  "status": "complete",
-  "missing": []
+  "signals": [],
+  "status": "incomplete",
+  "missing": [
+    "603370",
+    "603316",
+    "603203",
+    "600712",
+    "600658"
+  ]
 }
