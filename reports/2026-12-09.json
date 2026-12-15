@@ -1,12 +1,56 @@
 {
   "date": "2026-12-09",
   "strategy": "V3_mom2",
-  "signals": [],
-  "status": "incomplete",
-  "missing": [
-    "603316",
-    "603203",
-    "001212",
-    "603370"
-  ]
+  "signals": [
+    {
+      "rank": 1,
+      "code": "002164",
+      "name": "宁波东力",
+      "ret20": 0.2592423550890004,
+      "ret60": 1.5405156537753224,
+      "score": 5.484095406046021,
+      "buy_date": "2026-12-10",
+      "buy_open": 28.57,
+      "shares": 200,
+      "status": "closed",
+      "sell_date": "2026-12-11",
+      "sell_open": 26.4,
+      "net_pnl": -477.96,
+      "net_return": -0.083647
+    },
+    {
+      "rank": 2,
+      "code": "002268",
+      "name": "电科网安",
+      "ret20": 0.6335268505079827,
+      "ret60": 0.5919377652050919,
+      "score": 4.402362170777495,
+      "buy_date": "2026-12-10",
+      "buy_open": 22.48,
+      "shares": 300,
+      "status": "closed",
+      "sell_date": "2026-12-11",
+      "sell_open": 24.5,
+      "net_pnl": 553.91,
+      "net_return": 0.082134
+    },
+    {
+      "rank": 3,
+      "code": "000521",
+      "name": "长虹美菱",
+      "ret20": 0.6699999999999999,
+      "ret60": 0.35222672064777316,
+      "score": 3.8337659891386466,
+      "buy_date": "2026-12-10",
+      "buy_open": 6.32,
+      "shares": 1100,
+      "status": "closed",
+      "sell_date": "2026-12-11",
+      "sell_open": 6.65,
+      "net_pnl": 309.93,
+      "net_return": 0.044581
+    }
+  ],
+  "status": "complete",
+  "missing": []
 }
