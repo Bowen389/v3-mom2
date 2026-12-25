@@ -1,10 +1,10 @@
 {
-  "start": "2026-12-14",
-  "end": "2026-12-24",
+  "start": "2026-12-15",
+  "end": "2026-12-25",
   "sessions": 9,
   "signals": 18,
-  "closed": 10,
+  "closed": 9,
   "wins": 6,
-  "net_pnl": 277.37,
-  "mean_net_return": 0.002826
+  "net_pnl": 495.71,
+  "mean_net_return": 0.006
 }
