@@ -2,9 +2,9 @@
   "start": "2026-12-19",
   "end": "2026-12-29",
   "sessions": 7,
-  "signals": 0,
-  "closed": 0,
-  "wins": 0,
-  "net_pnl": 0,
-  "mean_net_return": null
+  "signals": 15,
+  "closed": 8,
+  "wins": 2,
+  "net_pnl": -3238.38,
+  "mean_net_return": -0.061153
 }

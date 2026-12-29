@@ -1,10 +1,56 @@
 {
   "date": "2026-12-25",
   "strategy": "V3_mom2",
-  "signals": [],
-  "status": "incomplete",
-  "missing": [
-    "002212",
-    "002439"
-  ]
+  "signals": [
+    {
+      "rank": 1,
+      "code": "603232",
+      "name": "格尔软件",
+      "ret20": 0.9174454828660437,
+      "ret60": 0.5455116133082236,
+      "score": 5.662771213592077,
+      "buy_date": "2026-12-28",
+      "buy_open": 25.39,
+      "shares": 200,
+      "status": "closed",
+      "sell_date": "2026-12-29",
+      "sell_open": 24.0,
+      "net_pnl": -318.29,
+      "net_return": -0.06268
+    },
+    {
+      "rank": 2,
+      "code": "002889",
+      "name": "东方嘉盛",
+      "ret20": 0.40459770114942506,
+      "ret60": 0.5199004975124375,
+      "score": 3.038796652298762,
+      "buy_date": "2026-12-28",
+      "buy_open": 16.5,
+      "shares": 400,
+      "status": "closed",
+      "sell_date": "2026-12-29",
+      "sell_open": 15.21,
+      "net_pnl": -565.21,
+      "net_return": -0.085638
+    },
+    {
+      "rank": 3,
+      "code": "002104",
+      "name": "恒宝股份",
+      "ret20": 0.5800000000000001,
+      "ret60": 0.27419354838709675,
+      "score": 2.781671909334785,
+      "buy_date": "2026-12-28",
+      "buy_open": 13.43,
+      "shares": 500,
+      "status": "closed",
+      "sell_date": "2026-12-29",
+      "sell_open": 12.22,
+      "net_pnl": -654.81,
+      "net_return": -0.097515
+    }
+  ],
+  "status": "complete",
+  "missing": []
 }
