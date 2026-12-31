@@ -1,9 +1,48 @@
 {
   "date": "2026-12-24",
   "strategy": "V3_mom2",
-  "signals": [],
-  "status": "incomplete",
-  "missing": [
-    "000847"
-  ]
+  "signals": [
+    {
+      "rank": 1,
+      "code": "603009",
+      "name": "北特科技",
+      "ret20": 0.9295980511571253,
+      "ret60": 0.6450674974039459,
+      "score": 4.04888540830323,
+      "buy_date": "2026-12-25",
+      "buy_open": 81.98,
+      "shares": 0,
+      "status": "below_one_lot"
+    },
+    {
+      "rank": 2,
+      "code": "603009",
+      "name": "北特科技",
+      "ret20": 0.9295980511571253,
+      "ret60": 0.6450674974039459,
+      "score": 4.04888540830323,
+      "buy_date": "2026-12-25",
+      "buy_open": 81.98,
+      "shares": 0,
+      "status": "below_one_lot"
+    },
+    {
+      "rank": 3,
+      "code": "002017",
+      "name": "铁流股份",
+      "ret20": 0.971671388101983,
+      "ret60": 0.4439834024896263,
+      "score": 3.556110728954435,
+      "buy_date": "2026-12-25",
+      "buy_open": 22.94,
+      "shares": 300,
+      "status": "closed",
+      "sell_date": "2026-12-28",
+      "sell_open": 20.9,
+      "net_pnl": -662.83,
+      "net_return": -0.096313
+    }
+  ],
+  "status": "complete",
+  "missing": []
 }
